@@ -1,0 +1,48 @@
+.toast {
+  position: fixed;
+  top: 90px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 250px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease;
+  z-index: 9999;
+}
+
+.toast-success {
+  background-color: #22c55e;
+}
+
+.toast-danger {
+  background-color: #ef4444;
+}
+
+.toast-warning {
+  background-color: #e69e23d2;
+}
+
+.toast-icon svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: white; /* el color de los íconos */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
